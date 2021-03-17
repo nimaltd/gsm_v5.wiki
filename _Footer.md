@@ -1,1 +1,1 @@
-SIM800C24 the last firmware
+SIM800C24 the last firmware[sim800c24](https://github.com/nimaltd/nimaltd.github.io/blob/master/1418B09SIM800C24_TLS12.rar)
